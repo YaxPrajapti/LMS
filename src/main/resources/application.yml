@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: LMS
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/LMS
+    username: postgres
+    password: Yax@6504
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update # options: none, validate, update, create, create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  # Optional: To log SQL queries in the console
+  output:
+    ansi:
+      enabled: ALWAYS
